@@ -1,6 +1,7 @@
 
 # SiteGuard AI
 ### AI-Powered Construction Site PPE Detection
+Live Demo: https://siteguard-ai.streamlit.app/
 
 SiteGuard AI is a computer vision application that uses a custom-trained **YOLO11n** object detection model to identify people, safety helmets, and workers without helmets in construction-site images and videos.
 
